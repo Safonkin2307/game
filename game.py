@@ -7,9 +7,9 @@ window.resizable(width= False, height= False)
 userScores = 0
 botScores = 0
 images = [
-PhotoImage(file="stone.png"),
-PhotoImage(file="scissors.png"),
-PhotoImage(file="paper.png"),
+PhotoImage(file="kamen.png"),
+PhotoImage(file="sciss.png"),
+PhotoImage(file="bym.png"),
 ]
 def button1(userImage):
     global images
